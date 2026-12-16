@@ -8,7 +8,7 @@ This is a resource pack for Gregtech created by [Zerrens](https://forum.industri
 
 Most pics are created by [Zerrens](https://forum.industrial-craft.net/core/user/12229-zerrens/), additional textures created/redesigned by Tian_mi.
 
-Many GregTech item textures and the bricked bronze casing come from [Modernity GTNH](https://github.com/ModernityGTNH/Modernity-GTNH), which builds on [GregTech: Refreshed](https://github.com/ULSTICK/GregTechRefreshed). With [MyCTMLib](https://github.com/GTNotLeisure/MyCTMLib) installed, the bricked bronze casing connects to itself.
+Many GregTech item textures, a number of GregTech casings and machine overlays, and the bricked bronze casing come from [Modernity GTNH](https://github.com/ModernityGTNH/Modernity-GTNH), which builds on [GregTech: Refreshed](https://github.com/ULSTICK/GregTechRefreshed). With [MyCTMLib](https://github.com/GTNotLeisure/MyCTMLib) installed, the bricked bronze casing and several of these casings connect to themselves.
 
 Recommend to use together with LisenokArtist’s [Crop texture pack](https://github.com/LisenokArtist/GT5_crop_texturepack) and a Unity backport of [IC2 texture pack](https://www.curseforge.com/minecraft/texture-packs/unity-ic2-1-7-10-backport), and use Optifine for connected texture & some custom textures.
 
